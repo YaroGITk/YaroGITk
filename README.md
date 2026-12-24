@@ -27,7 +27,6 @@ A LibreOffice Calc extension that lets you work with multiple CSV files in a sin
 ## What I'm Learning
 
 - I'm deepening my understanding of Core Java.
-- I practice algorithms and data structures by solving coding problems. You can find my solutions in my [NeetCode repository](https://github.com/YaroGITk/neetcode-submissions).
 
 ## Books
 
