@@ -38,3 +38,8 @@ A LibreOffice Calc extension that lets you work with multiple CSV files in a sin
 
 School of Space and Information Technology (IKIT)  
 Bachelor's program in Applied Informatics (09.03.03)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YaroGITk/YaroGITk/snake-output/snake-dark.svg">
+  <img alt="Snake eating my GitHub contributions" src="https://raw.githubusercontent.com/YaroGITk/YaroGITk/snake-output/snake.svg" width="100%">
+</picture>
